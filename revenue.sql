@@ -1,3 +1,4 @@
+-- filters out orders with no customer assigned
 select
     order_id,
     customer_id,
